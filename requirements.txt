@@ -1,0 +1,6 @@
+numpy
+pandas
+streamlit
+bokeh>=3.4.1
+openpyxl
+scikit-learn
